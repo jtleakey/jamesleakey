@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="James Leakey logo option 2">
+  <!-- Solid rounded square with wall-to-wall negative-space JL cutouts -->
+  <path fill="#14284B" fill-rule="evenodd" d="
+    M36 14 L84 14 C96.15 14 106 23.85 106 36 L106 84 C106 96.15 96.15 106 84 106 L36 106 C23.85 106 14 96.15 14 84 L14 36 C14 23.85 23.85 14 36 14 Z
+    M45 14 L57 14 L57 66 C57 79.5 48.8 87.5 37.5 87.5 C29.8 87.5 24.8 83.8 22.2 78 L32.2 72.5 C33.5 75.5 35.4 77 38 77 C42.6 77 45 73.2 45 66 L45 14 Z
+    M65 14 L77 14 L77 74.5 L106 74.5 L106 86.5 L65 86.5 L65 14 Z
+  "/>
+</svg>
