@@ -396,8 +396,8 @@ a:hover {
 }
 
 .skills-list li:not(:last-child)::after {
-  content: ",";
-  margin-right: 0.55rem;
+  content: "\00B7";
+  margin: 0 0.6rem;
   color: var(--muted);
 }
 
